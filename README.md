@@ -1,2 +1,1 @@
-# leetcode
-leetcode practice
+A collection of Java-based solutions to LeetCode problems, focused on developing efficient algorithms, strengthening data structures knowledge, and improving problem-solving skills through consistent practice. 
